@@ -85,3 +85,43 @@
   85%{box-shadow:0 0 0 11px #244d7500,0 6px 0 #15283d17}
 }
 @media(prefers-reduced-motion:reduce){.buy{animation:none}}
+
+/* Mobile: keep all preview text inside the cards and show Essential first. */
+@media (max-width: 720px) {
+  #bonus .bonus-grid { grid-template-columns: minmax(0, 1fr); min-width: 0; max-width: 100%; gap: 10px; }
+  #bonus .bonus { width: 100%; min-width: 0; max-width: 100%; grid-template-columns: minmax(0, 34%) minmax(0, 1fr); gap: 10px; padding: 10px; align-items: center; }
+  #bonus .bonus > div { min-width: 0; max-width: 100%; }
+  #bonus .bonus-sheets { width: 100%; min-width: 0; max-width: 140px; justify-self: center; }
+  #bonus .bonus :is(h3,p,small,.included) { max-width: 100%; overflow-wrap: anywhere; hyphens: auto; }
+  #bonus .bonus h3 { font-size: clamp(.94rem, 4vw, 1.04rem); line-height: 1.22; margin-bottom: 5px; }
+  #bonus .bonus p { font-size: .85rem; line-height: 1.38; }
+  #offer-card.plans-grid { grid-template-columns: minmax(0, 1fr); gap: 14px; width: 100%; min-width: 0; }
+  #offer-card > .offer-card.plan-basic { order: 0; }
+  #offer-card > .offer-card.plan-complete { order: 1; }
+  #offer-card > .offer-card { min-width: 0; max-width: 100%; gap: 7px; padding: 12px; }
+  #offer-card .offer-main-preview, #offer-card .basic-cover-wrap { height: 112px; max-height: 112px; aspect-ratio: auto; margin: 0 0 2px; }
+  #offer-card .offer-main-preview .atlas-cover-fan { width: min(100%, 172px); max-height: 112px; }
+  #offer-card .basic-cover-wrap img { width: auto; height: 96px; max-height: 96px; object-fit: contain; }
+  #offer-card .offer-count { padding: 2px 0 0; font-size: .72rem; }
+  #offer-card .offer-count strong { font-size: 1.05rem; }
+  #offer-card .offer-content { min-width: 0; gap: 0; overflow-wrap: anywhere; }
+  #offer-card .offer-content h3 { font-size: 1.45rem; margin-top: 2px; }
+  #offer-card .offer-sub { font-size: .81rem; line-height: 1.35; margin-top: 2px; }
+  #offer-card .offer-list { margin: 6px 0; }
+  #offer-card .offer-list li { font-size: .8rem; padding: 3px 0; gap: 5px; line-height: 1.28; }
+  #offer-card .offer-list li strong { min-width: 0; }
+  #offer-card .offer-list li span { flex-shrink: 0; font-size: .64rem; }
+  #offer-card .basic-note { font-size: .79rem; padding: 3px 0 6px; }
+  #offer-card .price { margin-top: 5px; padding: 5px 0 8px; }
+  #offer-card .price strong { font-size: 2.3rem; }
+  #offer-card .price small { font-size: .68rem; margin-top: 3px; }
+  #offer-card .buy { min-width: 0; min-height: 45px; padding: 10px 8px; line-height: 1.22; font-size: .77rem; white-space: normal; }
+  #offer-card .offer-trust { font-size: .68rem; line-height: 1.3; margin-top: 7px; gap: 2px; }
+  .mobile-bar .button { min-width: 0; flex-shrink: 1; padding-inline: 10px; white-space: normal; }
+}
+@media (max-width: 320px) {
+  #bonus .bonus { grid-template-columns: minmax(0, 1fr); gap: 9px; }
+  #bonus .bonus-sheets { max-width: 112px; }
+  #offer-card .offer-list li { flex-wrap: wrap; }
+}
+
