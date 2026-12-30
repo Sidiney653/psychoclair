@@ -125,3 +125,35 @@
   #offer-card .offer-list li { flex-wrap: wrap; }
 }
 
+
+/* Mobile plan navigation: expose the top of the complete option immediately below Essential. */
+@media (max-width: 720px) {
+  #offer-card.plans-grid { gap: 9px; }
+  #offer-card > .plan-basic { padding: 10px 12px; gap: 5px; }
+  #offer-card .plan-basic .basic-cover-wrap { height: 80px; max-height: 80px; }
+  #offer-card .plan-basic .basic-cover-wrap img { height: 69px; max-height: 69px; }
+  #offer-card .plan-basic .offer-count { font-size: .67rem; }
+  #offer-card .plan-basic .offer-content h3 { font-size: 1.3rem; line-height: 1.16; }
+  #offer-card .plan-basic .offer-list { margin-block: 4px; }
+  #offer-card .plan-basic .offer-list li { padding-block: 2px; }
+  #offer-card .plan-basic .basic-note { padding-block: 2px 4px; }
+  #offer-card .plan-basic .price { margin-top: 3px; padding-block: 4px 6px; }
+  #offer-card .plan-basic .price strong { font-size: 2.1rem; }
+  #offer-card .plan-basic .buy { min-height: 42px; padding-block: 8px; }
+  #offer-card .plan-basic .offer-trust { margin-top: 5px; gap: 1px; }
+  #offer-card > .plan-complete::before {
+    content: "FORMULE COMPLÈTE";
+    display: block;
+    align-self: stretch;
+    background: #244d75;
+    color: #fff;
+    text-align: center;
+    border-radius: 9px;
+    padding: 9px 8px;
+    font-weight: 800;
+    font-size: .89rem;
+    line-height: 1.2;
+    letter-spacing: .06em;
+  }
+}
+

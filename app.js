@@ -56,8 +56,9 @@
       });
     }
   }
-  const sticky=document.getElementById('mobile-bar'),buy=document.querySelector('.buy');
-  if('IntersectionObserver' in window)new IntersectionObserver(([entry])=>{sticky.classList.toggle('is-hidden',entry.isIntersecting)}, {threshold:.1}).observe(buy);
+  const sticky=document.getElementById('mobile-bar'),buyButtons=[...document.querySelectorAll('.buy')];
+  if(sticky&&buyButtons.length&&'IntersectionObserver' in window){const visible=new Set();const observer=new IntersectionObserver(entries=>{for(const entry of entries){if(entry.isIntersecting)visible.add(entry.target);else visible.delete(entry.target);}sticky.classList.toggle('is-hidden',visible.size>0)}, {threshold:.1});buyButtons.forEach(button=>observer.observe(button));}
   const url=new URL(location.href), keys=['utm_source','utm_medium','utm_campaign','utm_content','utm_term','sck','src','xcod'];
   for(const link of document.querySelectorAll('[data-checkout]')){let target=new URL(link.href);for(const key of keys)if(url.searchParams.has(key))target.searchParams.set(key,url.searchParams.get(key).slice(0,600));link.href=target.toString();}
 })();
+
