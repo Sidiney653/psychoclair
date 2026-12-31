@@ -145,15 +145,17 @@
     content: "FORMULE COMPLÈTE";
     display: block;
     align-self: stretch;
-    background: #244d75;
-    color: #fff;
+    background: none;
+    color: #244d75;
     text-align: center;
-    border-radius: 9px;
-    padding: 9px 8px;
+    border-radius: 0;
+    padding: 3px 0;
     font-weight: 800;
-    font-size: .89rem;
-    line-height: 1.2;
-    letter-spacing: .06em;
+    font-size: 1rem;
+    line-height: 1.25;
+    letter-spacing: .035em;
+    cursor: default;
+    pointer-events: none;
   }
 }
 
@@ -184,4 +186,5 @@
     aspect-ratio: 1100 / 790;
   }
 }
+
 
