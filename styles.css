@@ -157,3 +157,31 @@
   }
 }
 
+
+/* Mobile mockup legibility: larger original artwork, full cover visible. */
+@media (max-width: 720px) {
+  #offer-card .plan-basic .basic-cover-wrap {
+    height: clamp(134px, 42vw, 176px);
+    max-height: none;
+    padding: 5px;
+  }
+  #offer-card .plan-basic .basic-cover-wrap img {
+    display: block;
+    width: auto;
+    height: calc(clamp(134px, 42vw, 176px) - 12px);
+    max-height: none;
+    max-width: 88%;
+    object-fit: contain;
+  }
+  #offer-card .plan-complete .offer-main-preview {
+    height: clamp(155px, 52vw, 215px);
+    max-height: none;
+    padding: 4px;
+  }
+  #offer-card .plan-complete .offer-main-preview .atlas-cover-fan {
+    width: min(96%, 290px, 71vw);
+    max-height: none;
+    aspect-ratio: 1100 / 790;
+  }
+}
+
