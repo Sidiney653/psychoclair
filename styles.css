@@ -188,3 +188,18 @@
 }
 
 
+
+/* Keep the Complete-plan purchase area clean; the common guarantee and payment details remain in the FAQ and trust sections. */
+#offer-card .plan-complete .price small,
+#offer-card .plan-complete .offer-trust { display: none; }
+#offer-card .plan-complete .price strong::before {
+  content: "OFFRE DE LANCEMENT";
+  display: block;
+  margin: 0 0 5px;
+  color: #244d75;
+  font-size: .73rem;
+  font-weight: 750;
+  letter-spacing: .08em;
+  line-height: 1.3;
+}
+
